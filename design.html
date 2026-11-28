@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Layout Design</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background-color: black; color: white; font-family: Arial, sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+.container { width: 900px; border: 2px solid white; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 20px; }
+.carousel { border: 2px solid white; border-radius: 10px; height: 220px; display: flex; justify-content: center; align-items: center; font-size: 28px; }
+.cards-section { display: flex; justify-content: space-between; gap: 20px; }
+.card { border: 2px solid white; border-radius: 10px; flex: 1; height: 220px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; }
+.card-title { font-size: 20px; text-align: center; }
+.btn { border: 2px solid white; border-radius: 6px; background-color: steelblue; color: white; padding: 8px 16px; cursor: pointer; text-align: center; font-size: 16px; }
+.footer { border: 2px solid white; border-radius: 10px; padding: 15px; text-align: center; font-size: 16px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="carousel">Carousel</div>
+  <div class="cards-section">
+    <div class="card">
+      <div class="card-title">youtube<br>card</div>
+      <button class="btn">watch now</button>
+    </div>
+    <div class="card">
+      <div class="card-title">youtube<br>card</div>
+      <button class="btn">watch now</button>
+    </div>
+    <div class="card">
+      <div class="card-title">youtube<br>card</div>
+      <button class="btn">watch now</button>
+    </div>
+  </div>
+  <div class="footer">Copyright - Sandrina</div>
+</div>
+</body>
+</html>
